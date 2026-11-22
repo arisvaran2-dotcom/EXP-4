@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:*Arisvaran R* | | **Reg. No.:*26018819* | |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
